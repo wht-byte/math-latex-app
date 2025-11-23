@@ -1,0 +1,5 @@
+streamlit
+pix2tex[gui]
+pillow
+torch
+torchvision
